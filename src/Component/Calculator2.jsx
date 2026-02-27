@@ -11,9 +11,10 @@ export const Calculator2 = () => {
         const sum = parseFloat(num1) + parseFloat(num2)
         setResult(sum)
     }
-    function clearInputs() {        setNum1("")
-        setNum2("")
-      setResut(sum)
+    function clearInputs() {        
+      setNum1("")
+      setNum2("")
+      setResult(sum)
     }
 
   return (
